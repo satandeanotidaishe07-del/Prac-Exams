@@ -1,0 +1,4 @@
+ids=[101,102,101,103]
+
+duplicate_ids =set(ids)
+print(duplicate_ids)

@@ -1,0 +1,1 @@
+student_profile=("name","Unique","role","footballer","score",85)
